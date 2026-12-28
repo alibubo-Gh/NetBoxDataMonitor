@@ -1,7 +1,7 @@
 
 name: Build NetBox APK
 
-on:
+'on':
   workflow_dispatch:
   push:
     branches:
@@ -34,4 +34,3 @@ jobs:
         with:
           name: NetBoxDataMonitor-APK
           path: app/build/outputs/apk/debug/*.apk
-
